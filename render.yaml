@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: skill-shelf
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/categories
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
